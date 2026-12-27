@@ -2,6 +2,8 @@
 
 ### [LumiLang](https://lumilang.ai): smart displays that draw what the server sends
 
+<p><img src="send.svg" width="100%" alt="A small screen file is sent to a panel, which draws it"></p>
+
 - **Flash the panel once.** The firmware is compiled and installed a single time.
 - **The server sends a description.** A screen is one small file, plus the values it shows.
 - **The panel renders it.** The LumiLang engine draws it, animates it and reports taps back. A new screen needs no
