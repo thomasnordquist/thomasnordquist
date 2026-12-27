@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="A small screen file is sent to a panel, which draws a temperature and a Lamp button">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+.ui text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.d{animation:fly 4s ease-in-out infinite;opacity:0}
+@keyframes fly{0%{transform:translateX(0);opacity:0}8%{opacity:1}30%{transform:translateX(120px);opacity:1}36%,100%{transform:translateX(130px);opacity:0}}
+.ui{animation:draw 4s ease-out infinite}
+@keyframes draw{0%,30%{opacity:0}45%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.d{animation:none}.ui{animation:none}}
+</style>
+<rect width="840" height="300" rx="18" fill="#17130f"/>
+<rect x="24" y="44" width="380" height="232" rx="12" fill="#221d18"/>
+<text x="24" y="30" fill="#b9b0aa">the server sends</text>
+<text x="44" y="88" xml:space="preserve"><tspan fill="#b9b0aa">{ </tspan><tspan fill="#efb221">&quot;type&quot;</tspan><tspan fill="#b9b0aa">: </tspan><tspan fill="#9ad1a4">&quot;col&quot;</tspan><tspan fill="#b9b0aa">, </tspan><tspan fill="#efb221">&quot;children&quot;</tspan><tspan fill="#b9b0aa">: [</tspan></text><text x="44" y="115" xml:space="preserve"><tspan fill="#b9b0aa">  { </tspan><tspan fill="#efb221">&quot;type&quot;</tspan><tspan fill="#b9b0aa">: </tspan><tspan fill="#9ad1a4">&quot;label&quot;</tspan><tspan fill="#b9b0aa">,</tspan></text><text x="44" y="142" xml:space="preserve"><tspan fill="#b9b0aa">    </tspan><tspan fill="#efb221">&quot;text&quot;</tspan><tspan fill="#b9b0aa">: </tspan><tspan fill="#9ad1a4">&quot;{temp} °C&quot;</tspan><tspan fill="#b9b0aa"> },</tspan></text><text x="44" y="169" xml:space="preserve"><tspan fill="#b9b0aa">  { </tspan><tspan fill="#efb221">&quot;type&quot;</tspan><tspan fill="#b9b0aa">: </tspan><tspan fill="#9ad1a4">&quot;button&quot;</tspan><tspan fill="#b9b0aa">,</tspan></text><text x="44" y="196" xml:space="preserve"><tspan fill="#b9b0aa">    </tspan><tspan fill="#efb221">&quot;text&quot;</tspan><tspan fill="#b9b0aa">: </tspan><tspan fill="#9ad1a4">&quot;Lamp&quot;</tspan><tspan fill="#b9b0aa">,</tspan></text><text x="44" y="223" xml:space="preserve"><tspan fill="#b9b0aa">    </tspan><tspan fill="#efb221">&quot;on&quot;</tspan><tspan fill="#b9b0aa">: { </tspan><tspan fill="#efb221">&quot;tap&quot;</tspan><tspan fill="#b9b0aa">: </tspan><tspan fill="#9ad1a4">&quot;lamp.toggle&quot;</tspan><tspan fill="#b9b0aa"> } }</tspan></text><text x="44" y="250" xml:space="preserve"><tspan fill="#b9b0aa">] }</tspan></text>
+<circle class="d" style="animation-delay:0.00s" cx="424" cy="150" r="5.0" fill="#efb221"/><circle class="d" style="animation-delay:0.18s" cx="424" cy="150" r="4.3" fill="#efb221"/><circle class="d" style="animation-delay:0.36s" cx="424" cy="150" r="3.6" fill="#efb221"/><circle class="d" style="animation-delay:0.54s" cx="424" cy="150" r="2.9" fill="#efb221"/>
+<text x="582" y="30" fill="#b9b0aa">the panel draws</text>
+<rect x="582" y="44" width="232" height="232" rx="22" fill="#000" stroke="#4a423b" stroke-width="6"/>
+<g class="ui" text-anchor="middle">
+<text x="698" y="142" style="font-size:46px;font-weight:600" fill="#f7efef">21.5 °C</text>
+<rect x="640" y="178" width="116" height="46" rx="23" fill="#efb221"/>
+<text x="698" y="207" style="font-size:18px;font-weight:600" fill="#211c18">Lamp</text>
+</g>
+</svg>
